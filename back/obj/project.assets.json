@@ -4546,11 +4546,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\ClientesAPI.csproj",
+      "projectUniqueName": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\back\\ClientesAPI.csproj",
       "projectName": "ClientesAPI",
-      "projectPath": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\ClientesAPI.csproj",
+      "projectPath": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\back\\ClientesAPI.csproj",
       "packagesPath": "C:\\Users\\gag9ca\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\obj\\",
+      "outputPath": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\back\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

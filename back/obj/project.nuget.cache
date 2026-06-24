@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rr8LD68my+4=",
+  "dgSpecHash": "15oPMc7tib8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\ClientesAPI.csproj",
+  "projectFilePath": "C:\\Users\\gag9ca\\Desktop\\ClientesAPI\\back\\ClientesAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\gag9ca\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\gag9ca\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
